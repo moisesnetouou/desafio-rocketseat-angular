@@ -3,5 +3,10 @@
     "id": 1,
     "email": "novo@example.com",
     "password": "$2b$10$G/AWJa9n6GoXbN2JjU5YpuBZum/GbtWZR0J76mhVHgTlyMzwEFAm."
+  },
+  {
+    "id": 2,
+    "email": "moises2@example.com",
+    "password": "$2b$10$FvXC7MjxcKodWkuH/sIDNeuF9.Yy0BL.Y3yCdy7YseHNFnct5NrVy"
   }
 ]
